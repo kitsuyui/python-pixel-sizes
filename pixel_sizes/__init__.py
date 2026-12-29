@@ -39,7 +39,6 @@ class Size:
 
         Example: 1920x1080 => (16, 9)
         """
-        _ = self.width / self.height
         gcd = math.gcd(self.width, self.height)
         return self.width // gcd, self.height // gcd
 
